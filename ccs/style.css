@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+}
+
+html {
+    height: 100vh;
+}
+
+body {
+    height: 100%;
+}
+
+.hero {
+    background: url(..//imagenes/cafeteria.webp);
+    background-size: 100% 100%;
+    padding: 20px;
+}
+
+.primera {
+     color: rgb(250, 246, 246);
+    background-color: black;
+    height: 480px;
+    width: 350px;
+    display: flex;
+    margin-bottom: 20px;
+    padding: 2px;
+    border-left: 3px solid rgb(253, 252, 252);
+}
+
+header
+{
+    height: 200px;
+    width: 100%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: white;
+    font-size: 80px;
+    font-family: "Raleway";
+}
+
+.description {
+     color: rgb(253, 252, 252);
+     margin-bottom: 25px;
+}
+
